@@ -1,1 +1,23 @@
-Welcome to the healthy-minds wiki!
+Welcome to the healthy-minds wiki
+
+This will be the page with all the external documents/references
+
+
+Group Rules:
+
+https://docs.google.com/document/d/1K_ylptLHeUOgjbg-SQ-JoDzkvnTUNO7ZJyh9JpD-gnw/edit?usp=sharing
+
+Group Registration:
+
+https://docs.google.com/document/d/1hKmWwp1_UnmTKrii8IaU9Ft66dgtUVvxcI1mKWk9dQw/mobilebasic
+
+Canva Whiteboard:
+
+https://www.canva.com/design/DAHGJggYF44/w90vw-zHQTTXl4E9fmV0PQ/edit
+
+Feasibility Analysis - By Evgeniia & Prakirth:
+
+https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0
+
+
+
