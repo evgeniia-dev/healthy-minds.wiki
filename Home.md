@@ -19,5 +19,9 @@ Feasibility Analysis - By Evgeniia & Prakirth:
 
 https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0
 
+Feasibility Analysis presentation - by Evgeniia and Luisa: 
+
+https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link
+
 
 
