@@ -2,6 +2,9 @@ Welcome to the healthy-minds wiki
 
 This will be the page with all the external documents/references
 
+PSP logging:
+
+https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing
 
 Group Rules:
 
