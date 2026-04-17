@@ -26,5 +26,7 @@ Feasibility Analysis presentation - by Evgeniia and Luisa:
 
 https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link
 
+Deployment on Render process - https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing
+
 
 
