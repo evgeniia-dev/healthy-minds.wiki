@@ -28,5 +28,8 @@ https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share
 
 Deployment on Render process - https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing
 
+Backend Documentation:
+
+https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing
 
 
