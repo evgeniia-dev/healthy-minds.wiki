@@ -2,7 +2,7 @@ Welcome to the healthy-minds wiki
 
 This will be the page with all the external documents/references
 
-PSP logging:
+PSP Logging:
 
 https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing
 
@@ -32,4 +32,4 @@ Backend Documentation:
 
 https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing
 
-
+* [ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing)
