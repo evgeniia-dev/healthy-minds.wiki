@@ -33,3 +33,5 @@ Backend Documentation:
 https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing
 
 * [ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing) - By Musa*, Evgeniia, Luisa and Prakirth.
+
+Quality Control Checklist: https://docs.google.com/document/d/1FruSa2Il8mST_ETlLinTnoH046nanaQuNzy9R-jYe4A/edit?usp=sharing
