@@ -2,42 +2,28 @@ Welcome to the healthy-minds wiki
 
 This will be the page with all the external documents/references
 
-PSP Logging:
+- [PSP Logging](https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing)
 
-https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing
+- [Group Rules](https://docs.google.com/document/d/1K_ylptLHeUOgjbg-SQ-JoDzkvnTUNO7ZJyh9JpD-gnw/edit?usp=sharing)
 
-Group Rules:
+- [Group Registration](https://docs.google.com/document/d/1hKmWwp1_UnmTKrii8IaU9Ft66dgtUVvxcI1mKWk9dQw/mobilebasic)
 
-https://docs.google.com/document/d/1K_ylptLHeUOgjbg-SQ-JoDzkvnTUNO7ZJyh9JpD-gnw/edit?usp=sharing
+- [Canva Whiteboard](https://www.canva.com/design/DAHGJggYF44/w90vw-zHQTTXl4E9fmV0PQ/edit)
 
-Group Registration:
+- [Feasibility Analysis](https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0) - By Evgeniia & Prakirth:
 
-https://docs.google.com/document/d/1hKmWwp1_UnmTKrii8IaU9Ft66dgtUVvxcI1mKWk9dQw/mobilebasic
+- [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa: 
 
-Canva Whiteboard:
+- [Documentation for Deployment on Render](https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing) 
 
-https://www.canva.com/design/DAHGJggYF44/w90vw-zHQTTXl4E9fmV0PQ/edit
+- [Backend Documentation](https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing)
 
-Feasibility Analysis - By Evgeniia & Prakirth:
+- [ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing) - By Musa*, Evgeniia, Luisa and Prakirth.
 
-https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0
+- [Quality Control Checklist](https://docs.google.com/document/d/1FruSa2Il8mST_ETlLinTnoH046nanaQuNzy9R-jYe4A/edit?usp=sharing) - by Evgeniia.
 
-Feasibility Analysis presentation - by Evgeniia and Luisa: 
+- [Market Research - How to increase click ability and visibility of a website](https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing) - by Luisa.
 
-https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link
+- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds: 
 
-Deployment on Render process - https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing
-
-Backend Documentation:
-
-https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing
-
-[ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing) - By Musa*, Evgeniia, Luisa and Prakirth.
-
-Quality Control Checklist: https://docs.google.com/document/d/1FruSa2Il8mST_ETlLinTnoH046nanaQuNzy9R-jYe4A/edit?usp=sharing
-
-Market Research - How to increase click ability and visibility of a website: https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing
-
-Visual identity guide- Includes all the visual elements for our platform/brand Healthy Minds: https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing
-
-Figma Prototype - https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1
+- [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1)
