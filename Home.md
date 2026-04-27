@@ -12,7 +12,7 @@ This will be the page with all the external documents/references
 
 - [Feasibility Analysis](https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0) - By Evgeniia & Prakirth:
 
-- [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa: 
+- [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa. 
 
 - [Documentation for Deployment on Render](https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing) 
 
