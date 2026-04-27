@@ -10,7 +10,7 @@ This will be the page with all the external documents/references
 
 - [Canva Whiteboard](https://www.canva.com/design/DAHGJggYF44/w90vw-zHQTTXl4E9fmV0PQ/edit)
 
-- [Feasibility Analysis](https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0) - By Evgeniia & Prakirth:
+- [Feasibility Analysis](https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0) - By Evgeniia & Prakirth.
 
 - [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa. 
 
