@@ -24,6 +24,6 @@ This will be the page with all the external documents/references
 
 - [Market Research - How to increase click ability and visibility of a website](https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing) - by Luisa.
 
-- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds: 
+- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds.
 
 - [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1)
