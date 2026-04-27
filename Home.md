@@ -35,3 +35,6 @@ https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/
 * [ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing) - By Musa*, Evgeniia, Luisa and Prakirth.
 
 Quality Control Checklist: https://docs.google.com/document/d/1FruSa2Il8mST_ETlLinTnoH046nanaQuNzy9R-jYe4A/edit?usp=sharing
+
+Market Research - How to increase click ability and visibility of a website: https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing
+
