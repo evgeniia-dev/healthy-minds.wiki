@@ -37,4 +37,4 @@ https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/
 Quality Control Checklist: https://docs.google.com/document/d/1FruSa2Il8mST_ETlLinTnoH046nanaQuNzy9R-jYe4A/edit?usp=sharing
 
 Market Research - How to increase click ability and visibility of a website: https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing
-
+Visual identity guide- Includes all the visual elements for our platform/brand Healthy Minds: https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing
