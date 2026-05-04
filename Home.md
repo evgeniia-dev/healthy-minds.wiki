@@ -28,4 +28,4 @@ _This will be the page with all the external documents/references_
 
 - [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1)
 
-- [Functional and Non-Functional Requirements] ([)](https://docs.google.com/spreadsheets/d/11L2Wlxy-Yae7O0uGtf9rLzDBDEuB3_UdIQNXbTkeUlk/edit?usp=sharing)
+- [Functional and Non-Functional Requirements](https://docs.google.com/spreadsheets/d/11L2Wlxy-Yae7O0uGtf9rLzDBDEuB3_UdIQNXbTkeUlk/edit?usp=sharing)
