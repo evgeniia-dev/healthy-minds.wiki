@@ -32,4 +32,4 @@ _This will be the page with all the external documents/references_
 
 - [Database view instruction for DBeaver](https://docs.google.com/document/d/1ppv2agrMQeot3iB-FV2nul368aiT80IZ8BidZT5ayz8/edit?usp=sharing) - by Evgeniia
 
-- [ERD Diagram] (https://docs.google.com/presentation/d/1qeofn41tbf1IL5jUU4-oZIzoSLEVwhlWT9dXxg-kFhM/edit?usp=sharing) - By Luisa.
+- [ERD diagram] (https://docs.google.com/presentation/d/1qeofn41tbf1IL5jUU4-oZIzoSLEVwhlWT9dXxg-kFhM/edit?usp=sharing) - By Luisa.
