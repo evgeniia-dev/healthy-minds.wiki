@@ -14,9 +14,9 @@ _This will be the page with all the external documents/references_
 
 - [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa. 
 
-- [Documentation for Deployment on Render](https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing) 
+- [Documentation for Deployment on Render](https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing) by Evgeniia
 
-- [Backend Documentation](https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing)
+- [Backend Documentation](https://docs.google.com/document/d/1XSZvEg9-s_DvqbQJ15fafhBVjcKsOjKbMcXdGIqb4I0/edit?usp=sharing) by Evgeniia
 
 - [ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing) - By Musa*, Evgeniia, Luisa and Prakirth.
 
@@ -24,9 +24,9 @@ _This will be the page with all the external documents/references_
 
 - [Market Research - How to increase click ability and visibility of a website](https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing) - by Luisa.
 
-- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds.
+- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds, by Musa
 
-- [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1)
+- [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1) by Musa and Evgeniia
 
 - [Functional and Non-Functional Requirements](https://docs.google.com/spreadsheets/d/11L2Wlxy-Yae7O0uGtf9rLzDBDEuB3_UdIQNXbTkeUlk/edit?usp=sharing) - By Evgeniia*, Luisa*, Edwin and Prakirth.
 
