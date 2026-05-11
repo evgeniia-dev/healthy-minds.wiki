@@ -34,4 +34,8 @@ _This will be the page with all the external documents/references_
 
 - [ERD diagram](https://docs.google.com/presentation/d/1qeofn41tbf1IL5jUU4-oZIzoSLEVwhlWT9dXxg-kFhM/edit?usp=sharing) - By Luisa.
 
-- [Project Management: Infographics about Mental Health](https://docs.google.com/presentation/d/1HZHg_2eleMsuLUZqUE2N92IQqvE_T54Uo5nCRTG9Gy8/edit?usp=sharing) - By Luisa. 
+- [Project Management: Infographics about Mental Health](https://docs.google.com/presentation/d/1HZHg_2eleMsuLUZqUE2N92IQqvE_T54Uo5nCRTG9Gy8/edit?usp=sharing) - By Luisa.
+
+- User-specific System Interactions:
+  - [Healthcare Professional](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDUer7GlZ2CS7A3l-BJFMxWAayIjmSs1jixMD_whHD7E14?e=odo0X5)
+  - [Patient](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDEB9D055acTJMkyD-i4vQeAa3jT8tp0Flvo1UDvDSyxEM?e=UUQN1y)
