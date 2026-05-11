@@ -39,3 +39,5 @@ _This will be the page with all the external documents/references_
 - User-specific System Interactions (by Prakirth):
   - [Healthcare Professional](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDUer7GlZ2CS7A3l-BJFMxWAayIjmSs1jixMD_whHD7E14?e=odo0X5)
   - [Patient](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDEB9D055acTJMkyD-i4vQeAa3jT8tp0Flvo1UDvDSyxEM?e=UUQN1y)
+
+- [SDLC Analysis](https://docs.google.com/document/d/1VhOHCmSIsq_DE4xVQDd0_-lFCGPXKbBBa1B-bp7buKc/edit?usp=sharing) by Evgeniia
