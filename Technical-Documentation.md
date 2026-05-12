@@ -1,4 +1,4 @@
-# Welcome to the Technical Documentations
+# Technical Documentations
 
 _This will be the page with all the Technical Documentations_
 
