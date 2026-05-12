@@ -1,6 +1,6 @@
 # Welcome to the Healthy-Minds Wiki
 
-_This will be the page with all the external documents/references_
+_This will be the page with all the documents/references_
 
 - [PSP Logging](https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing)
 
