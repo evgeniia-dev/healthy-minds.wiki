@@ -41,3 +41,5 @@ _This will be the page with all the external documents/references_
   - [Patient](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDEB9D055acTJMkyD-i4vQeAa3jT8tp0Flvo1UDvDSyxEM?e=UUQN1y)
 
 - [SDLC Analysis](https://docs.google.com/document/d/1VhOHCmSIsq_DE4xVQDd0_-lFCGPXKbBBa1B-bp7buKc/edit?usp=sharing) by Evgeniia
+
+- [Risk Analysis] (https://docs.google.com/document/d/1AgCZCzYAm-8lyJ6OJpMBXTLhZDFkkXZ7Xv1TaNrzgBY/edit?usp=sharing) by Evgeniia and Prakirth 
