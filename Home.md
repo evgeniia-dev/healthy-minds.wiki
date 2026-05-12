@@ -42,4 +42,4 @@ _This will be the page with all the external documents/references_
 
 - [SDLC Analysis](https://docs.google.com/document/d/1VhOHCmSIsq_DE4xVQDd0_-lFCGPXKbBBa1B-bp7buKc/edit?usp=sharing) by Evgeniia
 
-- [Risk Analysis] (https://docs.google.com/document/d/1AgCZCzYAm-8lyJ6OJpMBXTLhZDFkkXZ7Xv1TaNrzgBY/edit?usp=sharing) by Evgeniia and Prakirth 
+- [Risk Analysis](https://docs.google.com/document/d/1AgCZCzYAm-8lyJ6OJpMBXTLhZDFkkXZ7Xv1TaNrzgBY/edit?usp=sharing) by Evgeniia and Prakirth 
