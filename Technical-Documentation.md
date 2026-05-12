@@ -1,5 +1,3 @@
-# Technical Documentations
-
 _This will be the page with all the Technical Documentations_
 
 - [SDLC Analysis](https://docs.google.com/document/d/1VhOHCmSIsq_DE4xVQDd0_-lFCGPXKbBBa1B-bp7buKc/edit?usp=sharing) by Evgeniia
