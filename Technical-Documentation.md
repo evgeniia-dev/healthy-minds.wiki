@@ -6,7 +6,7 @@ _This will be the page with all the Technical Documentations_
 
 - [Functional and Non-Functional Requirements](https://docs.google.com/spreadsheets/d/11L2Wlxy-Yae7O0uGtf9rLzDBDEuB3_UdIQNXbTkeUlk/edit?usp=sharing) - By Evgeniia*, Luisa*, Edwin and Prakirth.
 
-- User-specific System Interactions (by Prakirth):
+- UML Sequence Diagrams for User-specific System Interactions (by Prakirth):
   - [Healthcare Professional](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDUer7GlZ2CS7A3l-BJFMxWAayIjmSs1jixMD_whHD7E14?e=odo0X5)
   - [Patient](https://studentuef-my.sharepoint.com/:i:/g/personal/prakigov_uef_fi/IQDEB9D055acTJMkyD-i4vQeAa3jT8tp0Flvo1UDvDSyxEM?e=UUQN1y)
 
