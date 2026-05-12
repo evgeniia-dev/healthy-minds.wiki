@@ -2,17 +2,11 @@
 
 _This will be the page with all the documents/references_
 
-- [PSP Logging](https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing)
+- [Group Registration](https://docs.google.com/document/d/1hKmWwp1_UnmTKrii8IaU9Ft66dgtUVvxcI1mKWk9dQw/mobilebasic)
 
 - [Group Rules](https://docs.google.com/document/d/1K_ylptLHeUOgjbg-SQ-JoDzkvnTUNO7ZJyh9JpD-gnw/edit?usp=sharing)
 
-- [Group Registration](https://docs.google.com/document/d/1hKmWwp1_UnmTKrii8IaU9Ft66dgtUVvxcI1mKWk9dQw/mobilebasic)
-
 - [Canva Whiteboard](https://www.canva.com/design/DAHGJggYF44/w90vw-zHQTTXl4E9fmV0PQ/edit)
-
-- [Feasibility Analysis](https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0) - By Evgeniia & Prakirth.
-
-- [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa. 
 
 - [Documentation for Deployment on Render](https://docs.google.com/document/d/1R4QxBm-2cNucSWrlQs-gJB7kvvFzf-xjsURTbN4JVgs/edit?usp=sharing) by Evgeniia
 
@@ -20,22 +14,24 @@ _This will be the page with all the documents/references_
 
 - [Quality Control Checklist](https://docs.google.com/document/d/1FruSa2Il8mST_ETlLinTnoH046nanaQuNzy9R-jYe4A/edit?usp=sharing) - by Evgeniia.
 
-- [Market Research - How to increase click ability and visibility of a website](https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing) - by Luisa.
-
-- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds, by Musa
-
-- [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1) by Musa and Evgeniia
-
 - [Database view instruction for DBeaver](https://docs.google.com/document/d/1ppv2agrMQeot3iB-FV2nul368aiT80IZ8BidZT5ayz8/edit?usp=sharing) - by Evgeniia
 
-- [Project Management: Infographics about Mental Health](https://docs.google.com/presentation/d/1HZHg_2eleMsuLUZqUE2N92IQqvE_T54Uo5nCRTG9Gy8/edit?usp=sharing) - By Luisa.
 
-- [Risk Analysis](https://docs.google.com/document/d/1AgCZCzYAm-8lyJ6OJpMBXTLhZDFkkXZ7Xv1TaNrzgBY/edit?usp=sharing) by Evgeniia and Prakirth 
 
 
 <br />
 
-## Technical Documentations
+## Business Documentation
+
+- [Feasibility Analysis](https://docs.google.com/document/d/15FRxxntYXJulBFIhEyPQdidkijGg1diXgB9WqT8Y9MQ/edit?pli=1&tab=t.0) - By Evgeniia & Prakirth.
+
+- [Feasibility Analysis presentation](https://drive.google.com/file/d/1JcFRi-Q326D7NdyJUuhqu1AQROMimOh8/view?usp=share_link) - by Evgeniia and Luisa. 
+
+- [Risk Analysis](https://docs.google.com/document/d/1AgCZCzYAm-8lyJ6OJpMBXTLhZDFkkXZ7Xv1TaNrzgBY/edit?usp=sharing) by Evgeniia and Prakirth 
+
+<br />
+
+## Technical Documentation
 
 - [SDLC Analysis](https://docs.google.com/document/d/1VhOHCmSIsq_DE4xVQDd0_-lFCGPXKbBBa1B-bp7buKc/edit?usp=sharing) by Evgeniia
 
@@ -48,3 +44,29 @@ _This will be the page with all the documents/references_
 - [ERD diagram](https://docs.google.com/presentation/d/1qeofn41tbf1IL5jUU4-oZIzoSLEVwhlWT9dXxg-kFhM/edit?usp=sharing) - By Luisa.
 
 - [ALPHAS Evaluation](https://docs.google.com/document/d/17_YIS1E_uVx4vpe-No1CUQtoWkB22BivqtXQFRDvsZU/edit?usp=sharing) - By Musa*, Evgeniia, Luisa and Prakirth.
+
+- [PSP Logging](https://docs.google.com/spreadsheets/d/1Z3HjACRXumjo1Lmf9UqdQxhJlWZY7ExQzej994CUBj8/edit?usp=sharing)
+
+
+<br />
+
+## Frontend Resources
+- [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1) by Musa and Evgeniia
+
+- [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds, by Musa
+
+<br />
+
+_External Research for Frontend_
+
+- [Market Research - How to increase click ability and visibility of a website](https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing) - by Luisa.
+
+- [Project Management: Infographics about Mental Health](https://docs.google.com/presentation/d/1HZHg_2eleMsuLUZqUE2N92IQqvE_T54Uo5nCRTG9Gy8/edit?usp=sharing) - By Luisa.
+
+<br />
+
+_External Design Resources for Frontend_
+
+- [Photos for the website - choose free license](https://unsplash.com)
+
+- [React components](https://reactbits.dev)
