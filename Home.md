@@ -59,7 +59,7 @@ _This will be the page with all the documents/references_
 
 <br />
 
-*External Design Resources for Frontend*
+*External Design Resources*
 
 - [Photos for the website - choose free license](https://unsplash.com)
 
