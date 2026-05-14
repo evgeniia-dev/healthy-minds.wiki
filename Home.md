@@ -52,14 +52,22 @@ _This will be the page with all the documents/references_
 
 <br />
 
-## Frontend Resources
+## UI Documentation
 - [Figma Prototype](https://www.figma.com/design/tLLBlS8iGhOPLV2nIWjdza/Healthy-Minds-Prototype?node-id=0-1&t=I74yIMq5v5HbtxA7-1) by Musa and Evgeniia
 
 - [Visual identity guide](https://drive.google.com/file/d/1bUnNVXz44le35HfnMKs8WsT45xqPRvQA/view?usp=sharing)- Includes all the visual elements for our platform/brand Healthy Minds, by Musa
 
 <br />
 
-_External Research for Frontend_
+*External Design Resources for Frontend*
+
+- [Photos for the website - choose free license](https://unsplash.com)
+
+- [React components](https://reactbits.dev)
+
+<br />
+
+## Market Research Documentation
 
 - [Market Research - How to increase click ability and visibility of a website](https://docs.google.com/document/d/1UMg_MDxYUqAa-ouACUODa0qs_JE1ktM5UwlKiDqekGk/edit?usp=sharing) - by Luisa.
 
@@ -67,8 +75,3 @@ _External Research for Frontend_
 
 <br />
 
-_External Design Resources for Frontend_
-
-- [Photos for the website - choose free license](https://unsplash.com)
-
-- [React components](https://reactbits.dev)
